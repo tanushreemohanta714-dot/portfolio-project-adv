@@ -12,6 +12,14 @@
   <title>My Portfolio</title>
 
   <link rel="stylesheet" href="css/style.css">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
 </head>
 
 <body>
@@ -26,30 +34,49 @@
       <li><a href="contact.html">Contact</a></li>
     </ul>
   </nav>
-</header>
 
 <main>
+   <div class="project-container">
 
-  <section>
+  <section class="project-card">
     <h2>Welcome</h2>
-    <p>I am learning frontend development.</p>
+    <p>I am Tanushree mohanta,currently pursing Bachelor's of Computer Applications and am learning frontend development.</p>
   </section>
 
-  <section>
+  <section class="project-card">
     <h2>Projects</h2>
 
     <article>
       <h3>Portfolio Website</h3>
       <p>Created using HTML and CSS.</p>
+      <h3>landing page</h3>
+      <p>responsive web design project.</p>
     </article>
 
   </section>
+
+<section class="project-card">
+    <h2>contacts</h2>
+    <a>tanushreemohanta714@gmail.com</a>
+    <a>7325977860</a>
+
+</section>
 
 </main>
 
 <footer>
   <p>© 2026 My Portfolio</p>
 </footer>
+
+<button onclick="toggleTheme()">
+  Toggle Theme
+</button>
+
+<script>
+function toggleTheme() {
+  document.body.classList.toggle("dark-mode");
+}
+</script>
 
 </body>
 </html>
